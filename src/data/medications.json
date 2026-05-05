@@ -1,0 +1,574 @@
+[
+  {
+    "baseName": "Acebutolol HCl",
+    "doses": [
+      {
+        "doseName": "200mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 35.5,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Acebutolol+HCl"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$21.57",
+            "url": "https://www.costplusdrugs.com/medications/acebutolol-hcl-200mg-capsule-sectral/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 4,
+            "url": "https://www.amazon.com/s?k=Acebutolol+HCl&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Acyclovir",
+    "doses": [
+      {
+        "doseName": "400mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 10.8,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Acyclovir"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 4,
+            "url": "https://www.amazon.com/s?k=Acyclovir&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$6.68",
+            "url": "https://www.costplusdrugs.com/medications/Acyclovir-400mg-Tablet/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Albendazole",
+    "doses": [
+      {
+        "doseName": "200mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "CostPlus",
+            "price": "$99.01",
+            "url": "https://www.costplusdrugs.com/medications/albendazole-200mg-tablet/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": "$100.79",
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Albendazole"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 8,
+            "url": "https://www.amazon.com/s?k=Albendazole&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Aliskiren Fumarate",
+    "doses": [
+      {
+        "doseName": "150mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": "$94.06",
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Aliskiren+Fumarate"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$99.93",
+            "url": "https://www.costplusdrugs.com/medications/aliskiren-fumarate-150mg-tablet-tekturna/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": "$101.43",
+            "url": "https://www.amazon.com/s?k=Aliskiren+Fumarate&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Amiloride HCl",
+    "doses": [
+      {
+        "doseName": "5mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 12,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Amiloride+HCl"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 3,
+            "url": "https://www.amazon.com/s?k=Amiloride+HCl&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$9.96",
+            "url": "https://www.costplusdrugs.com/medications/amiloride-hcl-5mg-tablet-midamor/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Amitriptyline",
+    "doses": [
+      {
+        "doseName": "100mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 10,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Amitriptyline"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 3,
+            "url": "https://www.amazon.com/s?k=Amitriptyline&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$7.93",
+            "url": "https://www.costplusdrugs.com/medications/amitriptyline-100mg-tablet/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Amlodipine",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 9.1,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Amlodipine"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$5.30",
+            "url": "https://www.costplusdrugs.com/medications/amlodipine-10mg-tablet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 1,
+            "url": "https://www.amazon.com/s?k=Amlodipine&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Amlodipine-Atorvastatin",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 75,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Amlodipine-Atorvastatin"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$27.62",
+            "url": "https://www.costplusdrugs.com/medications/amlodipine-atorvastatin-10-10mg-tablet-caduet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 8,
+            "url": "https://www.amazon.com/s?k=Amlodipine-Atorvastatin&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Amoxicillin",
+    "doses": [
+      {
+        "doseName": "250mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "CostPlus",
+            "price": "$6.38",
+            "url": "https://www.costplusdrugs.com/medications/amoxicillin-250mg-capsule/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 10.5,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Amoxicillin"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 2.5,
+            "url": "https://www.amazon.com/s?k=Amoxicillin&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Aripiprazole",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 4,
+            "url": "https://www.amazon.com/s?k=Aripiprazole&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 11.5,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Aripiprazole"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$7.76",
+            "url": "https://www.costplusdrugs.com/medications/aripiprazole-10mg-tablet/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Atorvastatin",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "CostPlus",
+            "price": "$5.26",
+            "url": "https://www.costplusdrugs.com/medications/atorvastatin-10mg-tablet/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 9.7,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Atorvastatin"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 8.3,
+            "url": "https://www.amazon.com/s?k=Atorvastatin&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Azithromycin",
+    "doses": [
+      {
+        "doseName": "250mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 1,
+            "url": "https://www.amazon.com/s?k=Azithromycin&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$9.37",
+            "url": "https://www.costplusdrugs.com/medications/azithromycin-250mg-tablet/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 28,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Azithromycin"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Brenzavvy",
+    "doses": [
+      {
+        "doseName": "20mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "CostPlus",
+            "price": "$49.85",
+            "url": "https://www.costplusdrugs.com/medications/brenzavvy-20mg/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 47.75,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Brenzavvy"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 229.97,
+            "url": "https://www.amazon.com/s?k=Brenzavvy&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Bupropion XL",
+    "doses": [
+      {
+        "doseName": "150mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 10.8,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Bupropion+XL"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$5.99",
+            "url": "https://www.costplusdrugs.com/medications/bupropionxl-150mg-tablet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 3,
+            "url": "https://www.amazon.com/s?k=Bupropion+XL&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Calcium Acetate",
+    "doses": [
+      {
+        "doseName": "667mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 2,
+            "url": "https://www.amazon.com/s?k=Calcium+Acetate&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$8.80",
+            "url": "https://www.costplusdrugs.com/medications/calcium-acetate-phos-binder-667mg-tablet-calphron/"
+          },
+          {
+            "pharmacy": "DiRx",
+            "price": 25,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Calcium+Acetate"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Cinacalcet HCl",
+    "doses": [
+      {
+        "doseName": "30mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 30,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Cinacalcet+HCl"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$18.01",
+            "url": "https://www.costplusdrugs.com/medications/cinacalcet-hcl-30mg-tablet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 10,
+            "url": "https://www.amazon.com/s?k=Cinacalcet+HCl&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Dapagliflozin",
+    "doses": [
+      {
+        "doseName": "5mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": "$6.88",
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Dapagliflozin"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$8.01",
+            "url": "https://www.costplusdrugs.com/medications/dapagliflozin-propanediol-5mg-tablet-farxiga/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 27,
+            "url": "https://www.amazon.com/s?k=Dapagliflozin&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Ezetimibe",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 11,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Ezetimibe"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 4,
+            "url": "https://www.amazon.com/s?k=Ezetimibe&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$6.38",
+            "url": "https://www.costplusdrugs.com/medications/ezetimibe-10mg-tablet/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Famotidine",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 10.5,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Famotidine"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$6.50",
+            "url": "https://www.costplusdrugs.com/medications/famotidine-10mg-tablet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 5,
+            "url": "https://www.amazon.com/s?k=Famotidine&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Lansoprazole DR",
+    "doses": [
+      {
+        "doseName": "15mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 11.8,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Lansoprazole+DR"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 15,
+            "url": "https://www.amazon.com/s?k=Lansoprazole+DR&i=amazon-pharmacy"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$10.75",
+            "url": "https://www.costplusdrugs.com/medications/lansoprazole-15mg-capsule/"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Meloxicam",
+    "doses": [
+      {
+        "doseName": "10mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 9.1,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Meloxicam"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$275.44",
+            "url": "https://www.costplusdrugs.com/medications/meloxicam-10mg-capsule-vivlodex/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 745.2,
+            "url": "https://www.amazon.com/s?k=Meloxicam&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "baseName": "Pantoprazole Sodium",
+    "doses": [
+      {
+        "doseName": "20mg",
+        "pillCount": 30,
+        "sources": [
+          {
+            "pharmacy": "DiRx",
+            "price": 11,
+            "url": "https://www.dirxhealth.com/search/SeeAll?term=Pantoprazole+Sodium"
+          },
+          {
+            "pharmacy": "CostPlus",
+            "price": "$6.07",
+            "url": "https://www.costplusdrugs.com/medications/pantoprazoledelayedreleasedr-20mg-tablet/"
+          },
+          {
+            "pharmacy": "Amazon Pharmacy",
+            "price": 2,
+            "url": "https://www.amazon.com/s?k=Pantoprazole+Sodium&i=amazon-pharmacy"
+          }
+        ]
+      }
+    ]
+  }
+]
